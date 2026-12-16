@@ -1,0 +1,26 @@
+# 0xskill: free agent skills
+
+Four free agent skills for Claude Code, Codex and Cursor, made and tested by [0xskill](https://0xskill.com).
+
+```sh
+npx skills add 0xskill/skills
+```
+
+Pick one skill with `--skill`, for example `npx skills add 0xskill/skills --skill youtube-seo-kit`.
+
+| Skill | What it does | Examples |
+| --- | --- | --- |
+| `youtube-seo-kit` | Titles, a description with chapters, and tags for one video, written from its transcript | [See it work](https://0xskill.com/skills/youtube-seo-kit) |
+| `instagram-caption-hashtag-kit` | Three caption lengths, five hashtags, alt text and a first comment for one post, checked against Instagram's limits | [See it work](https://0xskill.com/skills/instagram-caption-hashtag-kit) |
+| `tiktok-hook-generator` | 20 or more hooks for one TikTok, each with the line to say, the on-screen text and the first shot, plus a top three | [See it work](https://0xskill.com/skills/tiktok-hook-generator) |
+| `claude-video-prompts` | 20 tested code to video prompts for short clips, from moving titles to charts, with a local render to MP4 | [See it work](https://0xskill.com/skills/claude-video-prompts) |
+
+Each skill is plain Markdown and small Node.js scripts, so you can read everything before you install it.
+
+More skills, with the examples they made, are at [0xskill.com](https://0xskill.com/skills).
+
+## Licence
+
+Free to use in your own work, personal or commercial. Reselling, republishing or redistributing the files is not allowed. All rights reserved; see [LICENSE](LICENSE) and the full terms at [0xskill.com/terms](https://0xskill.com/terms).
+
+0xskill is independent of the companies whose products its skills name.
