@@ -1,7 +1,8 @@
 # Test log
 
-Every prompt in the library was run with Claude Opus 5.5 (`claude-opus-5-5`) in Claude Code on
-2026-11-13 and 2026-11-14, with example values in the brackets, built as a HyperFrames 0.9.33
+Every prompt in the library was run with Claude Opus 5.5 (`claude-opus-5-5`) in Claude Code: the
+first 20 on 2026-11-13 and 2026-11-14 as below, the creator prompts C1–C3 on 2026-12-17 (their own
+section further down). The first 20 were run with example values in the brackets, built as a HyperFrames 0.9.33
 composition and rendered with `scripts/render.mjs --quality draft` (lint, browser check, render,
 contact sheet) on an Apple M1 Max. "Pass" means: no lint errors, `hyperframes check` passed, the
 MP4 has the requested size and length, and the contact sheet matches the beats of the prompt.
@@ -30,6 +31,19 @@ library holds the corrected version.
 | G2 | pass | 1080×1080, 8 s, 2.1 MB | 5 s | rotating squares by 90° makes the last frame equal the first: a clean loop |
 | G3 | pass after fix | 1080×1920, 10 s, 1.7 MB | 16 s | the title over the shapes failed the contrast check; the prompt now asks for a solid band under the text |
 | G4 | pass | 1080×1080, 10 s, 0.6 MB | 12 s | 48 bars updated from a pure function of t stay deterministic |
+
+### Creator prompts with sound
+
+C1–C3 were run with Claude Opus 5.5 (`claude-opus-5-5`) in Claude Code on 2026-12-17 on an Apple
+M4, through the sound kit (`sound.mjs voice`, `mix`) and `scripts/render.mjs`, which also ran
+`sound.mjs verify` on the MP4. "Pass" here also means: every script word heard, caption words
+within 0.15 s of the voice, -14 LUFS ± 1 and true peak at most -1 dBTP.
+
+| ID | Result | Output | Draft render | What the test taught (already in the prompt or the skill) |
+| --- | --- | --- | --- | --- |
+| C1 | pass after fix | 1080×1920, 30 s, 10.9 MB | 19 s | captions drew nothing (a clip of height 0) and then sat at the top (`.clip { inset: 0 }`): fixed in `assets/captions.js`; "clip's" is heard as "clip", so the line was rewritten |
+| C2 | pass after fix | 1080×1920, 21 s, 3.5 MB | 18 s | a whoosh on the cut hid the next line's first word and a one-syllable "it." before the gap went unheard: whooshes now lead the cut by 0.25 s and TURN ends on a phrase; the voice said the founder's name wrong, so the name went on screen as a label |
+| C3 | pass after fix | 1080×1920, 22 s, 1.8 MB | 19 s | the dim "?" in the empty slots failed the contrast check (1.85:1); the prompt now asks for placeholders that pass it |
 
 The first render on a machine takes longer (it downloads the CLI, a headless Chrome and the
 fonts). Final renders at the default quality take roughly 1.5–2× the draft times above.

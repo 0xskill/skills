@@ -24,8 +24,10 @@ anonymous usage data; `npx --yes hyperframes@0.9.33 telemetry disable` turns it 
    from scratch following the contract below).
 2. Write the composition for the prompt.
 3. From this skill's folder: `node scripts/render.mjs <path-to>/my-video --quality draft`.
-   It runs `hyperframes lint` and `hyperframes check`, renders `renders/final.mp4`, probes it and
-   writes `renders/final.contact.png` (evenly spaced frames).
+   It runs `hyperframes lint` and `hyperframes check`, renders `renders/final.mp4`, probes it,
+   re-encodes the video when the file is over `--max-mb` (the audio is copied as it is), writes
+   `renders/final.contact.png` (one frame per second, six across) and, when the project has
+   `sound.json`, runs `sound.mjs verify` on the MP4.
 4. Look at the contact sheet, fix, then render the final without `--quality draft`.
 
 Without Node scripts you can run the CLI directly from the project folder:
@@ -45,6 +47,41 @@ Without Node scripts you can run the CLI directly from the project folder:
   window.__timelines.main = tl; // key = data-composition-id
 </script>
 ```
+
+With sound (`references/sound.md`), the composition plays the kit's soundtrack as one clip and
+builds its timeline from the cues (`cues.js`, the same data as `cues.json`), so picture, captions
+and sound share one set of times:
+
+```html
+<div id="root" data-composition-id="main" data-start="0" data-duration="24.6" …>
+  <section id="shot-1" class="clip" data-start="0" data-duration="24.6" data-track-index="0">…</section>
+  <div id="captions" class="clip captions" data-start="0" data-duration="24.6"
+       data-track-index="1" data-track-kind="captions"></div>
+  <audio id="soundtrack" class="clip" src="soundtrack.wav" data-start="0" data-duration="24.6"
+         data-track-index="2"></audio>
+</div>
+<script src="cues.js"></script>
+<script src="captions.js"></script>
+<script>
+  const cues = window.SOUND_CUES; // written by sound.mjs voice; a composition may not fetch
+  const tl = gsap.timeline({ paused: true });
+  const line = (id) => cues.lines.find((l) => l.id === id);
+  tl.fromTo("#title", { y: 80, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5 }, line("hook").start);
+  Captions.add(tl, cues, "#captions");
+  window.__timelines = window.__timelines || {};
+  window.__timelines.main = tl;
+</script>
+```
+
+- `data-duration` is `cues.length`. The `<audio>` needs an `id`; never `play()`, `pause()` or
+  seek it from script: HyperFrames plays it in preview and renders it into the MP4 (AAC).
+- `assets/captions.js` (copy it next to `index.html`) draws the caption groups with the spoken
+  word marked; `data-track-kind="captions"` tells `check` that these lines follow the voice.
+- Run `sound.mjs mix` again after the picture is done if effects are tied to picture times.
+- Check the mix before a render: `sound.mjs verify soundtrack.wav --project <dir>` runs the same
+  loudness, word and caption checks on the soundtrack alone, in seconds.
+- A short label that names what you hear ("you hear: train") is not a line to read; if `check`
+  calls it `line_unread` at the end of the film, hold it 2 s or more rather than hiding it.
 
 - The root has `data-composition-id`, `data-start="0"`, `data-duration` (seconds),
   `data-width`/`data-height`; the viewport meta and the CSS size match.
@@ -69,6 +106,12 @@ Without Node scripts you can run the CLI directly from the project folder:
   tl.fromTo("#line", { strokeDashoffset: 1.1 },
     { strokeDashoffset: 0, autoRound: false, duration: 1.2, ease: "power2.inOut" }, 0.5);
   ```
+- Vertical video for Shorts, Reels and TikTok: nothing that matters (text, captions, faces, the
+  subject) in the bottom 20 % or the right 12 % of the frame, where the apps draw their buttons
+  and descriptions. Decoration and motion can fill those parts, so the frame never looks empty.
+- No `filter: blur()` or SVG `feGaussianBlur`: HyperFrames then captures every frame by
+  screenshot, several times slower (`render.mjs` names the line). Soft glows and steam: a
+  `radialGradient` fill or a wide stroke at low opacity.
 - Nothing time-based outside the timeline: no `Math.random()` (seed a PRNG), no `Date.now()`, no
   `requestAnimationFrame`, no `setInterval`, no CSS `transition`, no `repeat: -1`.
 - Canvas and other per-frame drawing: tween a plain object (`{ t: 0 } → { t: duration }`) and
@@ -90,7 +133,8 @@ Without Node scripts you can run the CLI directly from the project folder:
 - `nested_structure_needs_subcomposition` is a warning about the browser editor's timeline rows
   and does not affect the render of a single-file composition.
 - `check` craft warnings worth fixing: `first_frame_empty`, `line_unread` (the last line needs
-  about 0.5 s + 0.3 s per word, and at least 2 s).
+  about 0.5 s + 0.3 s per word, and at least 2 s), `film_silent` (a video meant for social with
+  no `<audio>`: add the soundtrack).
 - Contrast failures during a full-frame wipe or flash are expected.
 - Layout findings are geometry, measured on boxes. Fix the layout when the snapshot shows a real
   problem; when it shows the layout is intended, mark the element and re-run:
@@ -138,5 +182,6 @@ No Math.random, Date.now, requestAnimationFrame, timers or CSS transitions; anim
 opacity only; import Google Fonts with explicit weights. Strokes that draw: pathLength="1",
 stroke-dasharray="1 1.2", tween strokeDashoffset 1.1 to 0 with autoRound: false. Then run
 npx --yes hyperframes@0.9.33 lint, check and render --output final.mp4 in the project folder and
-look at a few frames before you finish.
+look at a few frames before you finish. For sound, play one <audio id="soundtrack" class="clip"
+src="soundtrack.wav" data-start="0" data-duration="…"> clip; never play() or seek it from script.
 ```

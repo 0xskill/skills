@@ -13,7 +13,7 @@ Pick one skill with `--skill`, for example `npx skills add 0xskill/skills --skil
 | `youtube-seo-kit` | Titles, a description with chapters, and tags for one video, written from its transcript | [See it work](https://0xskill.com/skills/youtube-seo-kit) |
 | `instagram-caption-hashtag-kit` | Three caption lengths, five hashtags, alt text and a first comment for one post, checked against Instagram's limits | [See it work](https://0xskill.com/skills/instagram-caption-hashtag-kit) |
 | `tiktok-hook-generator` | 20 or more hooks for one TikTok, each with the line to say, the on-screen text and the first shot, plus a top three | [See it work](https://0xskill.com/skills/tiktok-hook-generator) |
-| `claude-video-prompts` | 20 tested code to video prompts for short clips, from moving titles to charts, with a local render to MP4 | [See it work](https://0xskill.com/skills/claude-video-prompts) |
+| `claude-video-prompts` | 23 tested code to video prompts for short clips, from moving titles to narrated Shorts, with a local render to MP4 | [See it work](https://0xskill.com/skills/claude-video-prompts) |
 
 Each skill is plain Markdown and small Node.js scripts, so you can read everything before you install it.
 
