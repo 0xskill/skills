@@ -1,6 +1,6 @@
 # 0xskill: free agent skills
 
-Six free agent skills for Claude Code, Codex and Cursor, made and tested by [0xskill](https://0xskill.com).
+Seven free agent skills for Claude Code, Codex and Cursor, made and tested by [0xskill](https://0xskill.com).
 
 ```sh
 npx skills add 0xskill/skills
@@ -16,6 +16,7 @@ Pick one skill with `--skill`, for example `npx skills add 0xskill/skills --skil
 | `claude-video-prompts` | 23 tested code to video prompts for short clips, from moving titles to narrated Shorts, with a local render to MP4 | [See it work](https://0xskill.com/skills/claude-video-prompts) |
 | `watch-video` | Lets Claude look at a video file on your computer: a timed transcript, key frames and answers with timestamps | [See it work](https://0xskill.com/skills/watch-video) |
 | `claude-3d-animation` | A short 3D cartoon from one idea: characters with a story, built, animated and rendered by code in Blender on your own computer, with music and sound effects. Needs Blender 5.0 or newer; not an official Blender product | [See it work](https://0xskill.com/skills/claude-3d-animation) |
+| `lyric-video-maker` | Your own song and its lyrics as a lyric video: a 3D scene for every line, with the words as things in it, recorded in Chrome on your own computer. Needs FFmpeg and a one-time 1.3 GB download to listen to English singing | [See it work](https://0xskill.com/skills/lyric-video-maker) |
 
 Each skill is plain Markdown with small Node.js or Python scripts, so you can read everything before you install it.
 
