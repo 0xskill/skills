@@ -1,0 +1,14 @@
+{
+  "title": "The fox who watered a lamp",
+  "style": "clay",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "poses": 12,
+  "mark": null,
+  "shots": [
+    { "id": "s1", "seconds": 4.5, "says": "A fox in a raincoat climbs to a drooping flower and waters it. A sheep looks up." },
+    { "id": "s2", "seconds": 3.5, "says": "The flower stands up, opens and shines like a lamp. The fox laughs." }
+  ],
+  "cover": { "shot": "s2", "at": 2.75 }
+}
