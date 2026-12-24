@@ -1,6 +1,6 @@
 # 0xskill: free agent skills
 
-Ten free agent skills for Claude Code, Codex and Cursor, made and tested by [0xskill](https://0xskill.com).
+Sixteen free agent skills for Claude Code, Codex and Cursor, made and tested by [0xskill](https://0xskill.com).
 
 ```sh
 npx skills add 0xskill/skills
@@ -12,12 +12,18 @@ Pick one skill with `--skill`, for example `npx skills add 0xskill/skills --skil
 
 | Skill | What it does | Examples |
 | --- | --- | --- |
-| `youtube-seo-kit` | Titles, a description with chapters, and tags for one video, written from its transcript | [See it work](https://0xskill.com/skills/youtube-seo-kit) |
+| `youtube-seo-kit` | Titles, a description with chapters, and tags for one video, built on phrases checked against YouTube's search suggestions. The check needs network access | [See it work](https://0xskill.com/skills/youtube-seo-kit) |
 | `youtube-script-writer` | A timed, shoot-ready script for a long YouTube video, with cues and a shot list, written from your notes | [See it work](https://0xskill.com/skills/youtube-script-writer) |
 | `youtube-transcript-to-shorts` | Finds the Shorts inside your long video from its captions and plans each cut, with optional FFmpeg commands | [See it work](https://0xskill.com/skills/youtube-transcript-to-shorts) |
 | `youtube-title-thumbnail-lab` | Ten or more titles, three thumbnail drafts as PNGs and an A/B test plan for one YouTube video. The drafts need the npm package `@resvg/resvg-js` | [See it work](https://0xskill.com/skills/youtube-title-thumbnail-lab) |
 | `instagram-caption-hashtag-kit` | Three caption lengths, five hashtags, alt text and a first comment for one post, checked against Instagram's limits | [See it work](https://0xskill.com/skills/instagram-caption-hashtag-kit) |
+| `instagram-reel-script-writer` | A Reel script you can film today: hook options, a beat sheet timed to the second, a shot list and the caption | [See it work](https://0xskill.com/skills/instagram-reel-script-writer) |
+| `instagram-carousel-builder` | Designs an Instagram carousel slide by slide and draws it as PNGs ready to upload, with caption and alt text. Needs Chrome, Edge, Chromium or Brave on your computer | [See it work](https://0xskill.com/skills/instagram-carousel-builder) |
+| `instagram-content-calendar` | Two to four weeks of dated Instagram posts, each with its complete caption, exported to your calendar app | [See it work](https://0xskill.com/skills/instagram-content-calendar) |
 | `tiktok-hook-generator` | 20 or more hooks for one TikTok, each with the line to say, the on-screen text and the first shot, plus a top three | [See it work](https://0xskill.com/skills/tiktok-hook-generator) |
+| `tiktok-script-writer` | A timed TikTok script to film from: an opening with alternates, a beat sheet with shots and voiceover, and the caption | [See it work](https://0xskill.com/skills/tiktok-script-writer) |
+| `tiktok-app-marketing-kit` | Angles, hooks, UGC-style scripts, carousels and a dated two-week plan for marketing an app on TikTok, with posts to boost | [See it work](https://0xskill.com/skills/tiktok-app-marketing-kit) |
+| `tiktok-trend-remix-planner` | Turns a TikTok trend you describe into 3 to 5 versions for your niche, each storyboarded and checked for safety | [See it work](https://0xskill.com/skills/tiktok-trend-remix-planner) |
 | `claude-video-prompts` | 23 tested code to video prompts for short clips, from moving titles to narrated Shorts, with a local render to MP4 | [See it work](https://0xskill.com/skills/claude-video-prompts) |
 | `watch-video` | Lets Claude look at a video file on your computer: a timed transcript, key frames and answers with timestamps | [See it work](https://0xskill.com/skills/watch-video) |
 | `claude-3d-animation` | A short 3D cartoon from one idea: characters with a story, built, animated and rendered by code in Blender on your own computer, with music and sound effects. Needs Blender 5.0 or newer; not an official Blender product | [See it work](https://0xskill.com/skills/claude-3d-animation) |

@@ -1,6 +1,6 @@
 # YouTube metadata limits and rules (with sources)
 
-Every rule below was read on the official YouTube Help Center or YouTube developer docs. Rules change: treat each line as "as of the check date, YouTube says …" and defer to the live page if they differ. `scripts/check-metadata.mjs` enforces the hard limits in this file.
+Every rule below was read on the official YouTube Help Center or YouTube developer docs. Rules change: treat each line as "as of the check date, YouTube says …" and defer to the live page if they differ. `scripts/check-metadata.mjs` checks the hard limits in this file.
 
 ## Hard limits (the upload fails or the field is rejected)
 
@@ -15,7 +15,8 @@ Every rule below was read on the official YouTube Help Center or YouTube develop
 ## Official guidance (not enforced by the upload, but stated by YouTube)
 
 - **Title**: "Be accurate." Viewers may only see part of the title, so keep it short and put the most important words near the beginning. Limit ALL CAPS and emoji. — https://support.google.com/youtube/answer/12340300 (checked 2026-11-11)
-- **Description**: the first few lines are what viewers see first, so use them to describe the video. Identify 1–2 main words that describe the video and use them in both the title and the description. YouTube suggests the Research tab in YouTube Analytics and Google Ads Keyword Planner to find popular keywords and synonyms. Link related playlists. — https://support.google.com/youtube/answer/12948449 (checked 2026-11-11)
+- **Description**: the first few lines are what viewers see first, so use them to describe the video. Identify 1–2 main words that describe the video and use them in both the title and the description. "Search terms are matched with the video and the text in the description." YouTube suggests the Research tab in YouTube Analytics and Google Ads Keyword Planner to find popular keywords and synonyms. Link related playlists. — https://support.google.com/youtube/answer/12948449 (checked 2026-12-24)
+- **Search suggestions**: YouTube calls them search predictions. They "come from possible search terms related to what you're looking for and what other people have already searched for" and are made "based on factors like popularity or similarity". They carry no numbers and are not an endorsement. Predictions in the app can be personal; the bundled script asks without an account or cookies. — https://support.google.com/youtube/answer/9872296 (checked 2026-12-24)
 - **Tags**: title, thumbnail and description matter more for discovery; tags "play a minimal role" and are mainly useful when the video's subject is commonly misspelled. "Adding excessive tags to your video description is against our policies on spam, deceptive practices, and scams." — https://support.google.com/youtube/answer/146402 (checked 2026-11-11)
 - **Hashtags**: can go in the title or description; up to three hashtags YouTube considers most engaging appear by the title, and all of them stay in the description. Do not add hashtags unrelated to the video; the more you add, the less relevant they become for searchers. — https://support.google.com/youtube/answer/6390658 (checked 2026-11-11)
 - **Misleading metadata**: the spam policy prohibits "maliciously misleading titles, thumbnails, descriptions, or imagery to trick users into clicking" (example: a title that promises a full match when the video is a clip). — https://support.google.com/youtube/answer/2801973 (checked 2026-11-11)
@@ -27,4 +28,4 @@ Every rule below was read on the official YouTube Help Center or YouTube develop
 
 - How many title characters are visible in each surface. Write as if only the first ~50–60 characters are seen (guidance from the "front-load" advice above, not a published number).
 - A limit or ideal count for tags beyond the 500-character list cap.
-- A length limit for pinned comments, or search volumes for keywords. Never invent search volumes; say "check in YouTube Analytics → Research".
+- A length limit for pinned comments, the search volume of a phrase, or how the search suggestions are ordered. Never invent a volume or a rank; Google Ads Keyword Planner has volumes for Google searches, and the Research tab in YouTube Analytics shows what an audience searches for.
