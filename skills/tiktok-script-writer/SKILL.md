@@ -1,10 +1,10 @@
 ---
 name: tiktok-script-writer
 description: Writes complete, ready-to-film TikTok scripts from 15 seconds to several minutes. Covers a 1 to 3 second hook (spoken line, on-screen text and opening shot), timed retention beats, shot list, on-screen text, voiceover, sound cues, caption, hashtags and a CTA, in the right format (story time, tutorial, green screen, POV skit, stitchable prompt, listicle, myth-bust). Includes a timing script that sets beat timecodes from the voiceover word count. Use this whenever someone wants a TikTok script, a short-form video script, talking points to film, or a story turned into a TikTok, or wants their video to qualify for 1-minute monetization, even if they only say "help me make a video about X".
-license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
+license: MIT. The full text is in LICENSE.txt
 metadata:
-  version: "1.0.0"
-  updated: "2026-11-11"
+  version: "1.0.1"
+  updated: "2026-12-25"
 ---
 
 # TikTok Script Writer

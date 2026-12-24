@@ -1,10 +1,10 @@
 ---
 name: tiktok-hook-generator
 description: Generates 20+ scroll-stopping TikTok hooks for one video topic, grouped by hook type (contrarian, result-first, question, list, story, and more). Every hook comes with the spoken first line, the on-screen text and the opening shot, then a ranked top 3 and a simple test plan. Use this whenever someone wants hooks, openers, first lines, intros or the first 3 seconds for a TikTok (or a Reel or Short), says their videos get swiped away early, or is about to film a short video and has not nailed the opening, even if they never say the word hook.
-license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
+license: MIT. The full text is in LICENSE.txt
 metadata:
-  version: "1.0.0"
-  updated: "2026-11-11"
+  version: "1.0.1"
+  updated: "2026-12-25"
 ---
 
 # TikTok Hook Generator

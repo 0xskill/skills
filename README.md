@@ -1,6 +1,6 @@
 # 0xskill: free agent skills
 
-Sixteen free agent skills for Claude Code, Codex and Cursor, made and tested by [0xskill](https://0xskill.com).
+Sixteen free agent skills for Claude Code, Codex, Cursor and Antigravity, made and tested by [0xskill](https://0xskill.com).
 
 ```sh
 npx skills add 0xskill/skills
@@ -35,6 +35,8 @@ More skills, with the examples they made, are at [0xskill.com](https://0xskill.c
 
 ## Licence
 
-Free to use in your own work, personal or commercial. Reselling, republishing or redistributing the files is not allowed. All rights reserved; see [LICENSE](LICENSE) and the full terms at [0xskill.com/terms](https://0xskill.com/terms).
+The twelve YouTube, Instagram and TikTok skills are released under the [MIT License](LICENSE): use, copy, change and share them, commercially too, as long as the copyright and licence notice stays with them. Our name, our logo and the examples on [0xskill.com](https://0xskill.com) are not covered by it.
+
+Four skills are not under MIT: `claude-video-prompts`, `watch-video`, `claude-3d-animation` and `lyric-video-maker`. You may use them in your own work, personal or commercial, but not resell, republish or redistribute their files; see [LICENSE-VIDEO-SKILLS](LICENSE-VIDEO-SKILLS).
 
 0xskill is independent of the companies whose products its skills name.

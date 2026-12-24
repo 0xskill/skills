@@ -4,8 +4,8 @@ description: Turn a finished song and its lyrics into a lyric video in which eve
 license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
 compatibility: Needs Node.js 22+, FFmpeg on PATH, Google Chrome (or CHROME_PATH) with a GPU, a shell, 8 GB of memory, 3 GB of free disk, and network access for npm packages and, once, 1.3 GB of listening models. The agent must be able to look at images. Listening works for English; other languages need an LRC or SRT file.
 metadata:
-  version: "1.0.0"
-  updated: "2026-12-23"
+  version: "1.0.1"
+  updated: "2026-12-25"
 ---
 
 # Lyric video maker

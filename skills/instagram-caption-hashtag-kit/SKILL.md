@@ -1,10 +1,10 @@
 ---
 name: instagram-caption-hashtag-kit
 description: Turn a description of an Instagram post, carousel or Reel into a ready-to-paste caption kit - three caption lengths with a hook first line, the search keyword placed where Instagram Search reads it, a hashtag set built for Instagram's current 5-hashtag limit, alt text, and a first comment - then check it against Instagram's official limits with a bundled script. Use this whenever someone asks for an Instagram or IG caption, hashtags, alt text or a first comment, asks what to write under a post or Reel, pastes a caption to fix, shorten or make more searchable, or is about to post on Instagram and wants the copy done, even if they only say "insta caption" or "hashtags for this".
-license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
+license: MIT. The full text is in LICENSE.txt
 metadata:
-  version: "1.0.0"
-  updated: "2026-11-11"
+  version: "1.0.1"
+  updated: "2026-12-25"
 ---
 
 # Instagram caption & hashtag kit

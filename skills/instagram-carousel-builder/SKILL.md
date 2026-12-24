@@ -1,11 +1,11 @@
 ---
 name: instagram-carousel-builder
 description: Make a complete Instagram carousel from a topic, notes, a post or an article - every slide designed in HTML with drawings, mock-ups or charts that fit the content, drawn to upload-ready PNGs of the exact size (1080x1350, 1080x1440 or 1080x1080) with the Chrome or Edge already on the computer, then checked for cut-off text, faint or tiny text, safe area, alt text, one call to action and Instagram's caption limits. Hands over the slides, a contact sheet, the caption with at most 5 hashtags and alt text per slide. Use this whenever someone wants an Instagram or IG carousel, swipe post, multi-slide post, educational slides, a listicle or how-to as images, or wants a blog post, thread or idea turned into carousel slides, even if they only say "make a carousel about X" or "turn this into IG slides".
-license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
+license: MIT. The full text is in LICENSE.txt
 compatibility: Needs Node.js 18 or later and an installed Chrome, Edge, Chromium or Brave. No npm packages, no account, no network.
 metadata:
-  version: "2.0.0"
-  updated: "2026-12-24"
+  version: "2.0.1"
+  updated: "2026-12-25"
 ---
 
 # Instagram carousel builder

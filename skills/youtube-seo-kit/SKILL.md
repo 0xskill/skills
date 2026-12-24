@@ -1,11 +1,11 @@
 ---
 name: youtube-seo-kit
 description: Writes the YouTube Studio metadata for a video - title options, description with chapters, hashtags, tags and a pinned comment - around phrases people really type into YouTube search. A bundled script collects phrases from YouTube's own search suggestions and checks them one by one; a second one checks the finished pack against YouTube's limits (100-character title, 5,000-character description, 500-character tag list, chapter rules). Use it whenever someone is about to upload, publish or re-optimize a YouTube video and asks for a title, description, tags, timestamps, chapters, hashtags, keywords or YouTube SEO, even if they only paste a transcript and say "help me publish this", and when someone asks what people search for on YouTube about a topic.
-license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
+license: MIT. The full text is in LICENSE.txt
 compatibility: Node.js 18+ for the two bundled scripts (no packages, no account, no key). The phrase check needs network access to suggestqueries.google.com; without it the pack still gets written, with its phrases marked as unchecked.
 metadata:
-  version: "2.0.0"
-  updated: "2026-12-24"
+  version: "2.0.1"
+  updated: "2026-12-25"
 ---
 
 # YouTube SEO Kit

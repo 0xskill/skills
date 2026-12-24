@@ -1,10 +1,10 @@
 ---
 name: youtube-script-writer
 description: Writes complete, shoot-ready scripts for long-form YouTube videos from a topic, outline, notes or research - a hook that pays off the title and thumbnail inside 30 seconds, a clear promise, a retention structure matched to the format (tutorial, list, story, review, explainer), a beat every 60-90 seconds, B-roll, on-screen text and sound cues, a CTA and end-screen bridge - and times every section with a bundled runtime estimator. Use it whenever a creator wants a YouTube script, video script, voiceover, talking points turned into a script, a better intro or hook, or a video planned to a target length, even if they just say "help me write my next video" or paste bullet notes.
-license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
+license: MIT. The full text is in LICENSE.txt
 metadata:
-  version: "1.0.0"
-  updated: "2026-11-11"
+  version: "1.0.1"
+  updated: "2026-12-25"
 ---
 
 # YouTube Script Writer

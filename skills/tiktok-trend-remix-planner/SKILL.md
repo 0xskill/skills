@@ -1,10 +1,10 @@
 ---
 name: tiktok-trend-remix-planner
 description: Turns a TikTok trend the user describes (a format, sound, meme, transition or challenge they saw) into 3 to 5 remix plans for their own niche. Each plan has a timed storyboard, duration, shooting checklist, on-screen text, caption, sound plan, and an originality and brand-safety check, plus a go/no-go call and a ranked pick. Works only from the user's own description and never browses or scrapes TikTok. Use this whenever someone says they saw a trend, sound or format on TikTok (or Reels or Shorts) and wants to do their own version, asks "how can my brand or niche jump on this trend", or wants to adapt a viral format safely, even if they never say "remix".
-license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
+license: MIT. The full text is in LICENSE.txt
 metadata:
-  version: "1.0.0"
-  updated: "2026-11-11"
+  version: "1.0.1"
+  updated: "2026-12-25"
 ---
 
 # TikTok Trend Remix Planner

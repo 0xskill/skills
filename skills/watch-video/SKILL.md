@@ -4,8 +4,8 @@ description: Watches a video file on the user's computer (MP4, MOV, WebM, MKV) a
 license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
 compatibility: Node.js 18+ and FFmpeg (free). Speech to text runs locally through npx hyperframes@0.9.33 and needs a one-time free download of about 600 MB; a caption file works instead. Videos without speech need neither.
 metadata:
-  version: "1.0.0"
-  updated: "2026-12-22"
+  version: "1.0.1"
+  updated: "2026-12-25"
 ---
 
 # Watch Video

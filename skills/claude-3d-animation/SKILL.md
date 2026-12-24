@@ -4,8 +4,8 @@ description: Turn one sentence into a finished 3D animated short with characters
 license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
 compatibility: Needs Blender 5.0 or newer (free, macOS, Windows or Linux), Node.js 22+, FFmpeg on PATH, a shell, and several hours of computer time for a 30-second film at full quality (a graphics card is strongly advised; faster settings exist). Works offline. The agent must be able to look at images.
 metadata:
-  version: "1.0.0"
-  updated: "2026-12-23"
+  version: "1.0.1"
+  updated: "2026-12-25"
 ---
 
 # Claude 3D Animation

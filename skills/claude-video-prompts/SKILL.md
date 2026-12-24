@@ -4,8 +4,8 @@ description: A library of 23 tested prompts for making short videos with Claude 
 license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
 compatibility: Rendering needs Node.js 22+, FFmpeg on PATH, a shell and network access on the first run. The local voice also needs Python 3.10-3.13 and a one-time download (about 170 MB of packages, then about 340 MB of model), which the agent asks about first; without it, the user's own recording works. The prompts themselves work in any agent that can write files.
 metadata:
-  version: "1.1.0"
-  updated: "2026-12-17"
+  version: "1.1.1"
+  updated: "2026-12-25"
 ---
 
 # Claude video prompts

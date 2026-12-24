@@ -1,11 +1,11 @@
 ---
 name: instagram-content-calendar
 description: Plan Instagram content for a set period and hand it over finished - every post with its date, time, format, what to film or design, and the complete caption written out (hook, body, call to action, at most 5 hashtags) - as a calendar file for Google Calendar, Apple Calendar or Outlook, a table for Notion or Google Sheets, and a readable plan. Handles launches, sales and deadlines, and a bundled script checks dates, time zone, posts per week and captions. Use this whenever someone asks for an Instagram or IG content plan, posting schedule, content calendar, what to post this month, a launch plan for Instagram, captions for the coming weeks, or wants their IG ideas organised into dates, even if they do not say "calendar".
-license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
+license: MIT. The full text is in LICENSE.txt
 compatibility: Needs Node.js 18 or later for the calendar files. No npm packages, no account, no network.
 metadata:
-  version: "2.0.0"
-  updated: "2026-12-24"
+  version: "2.0.1"
+  updated: "2026-12-25"
 ---
 
 # Instagram content calendar

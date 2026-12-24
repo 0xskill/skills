@@ -1,11 +1,11 @@
 ---
 name: youtube-title-thumbnail-lab
 description: Build a YouTube title and thumbnail test kit for one video - 10+ title variants grouped by angle with character counts checked against YouTube's 100-character limit, three clearly different thumbnail concepts (one idea, at most four on-image words that do not repeat the title, a focal subject, layout and colours, the title each pairs with), each rendered as a 1280x720 PNG draft by a bundled SVG-to-PNG renderer, a contact sheet that previews them at feed and small sizes next to their titles, and a test plan for YouTube Studio's A/B Testing (Test and compare). Use this whenever someone wants YouTube titles, title ideas, thumbnail ideas, a thumbnail draft or mockup, title and thumbnail A/B tests, better click-through or packaging for a video, or asks what to call a video or what to put on its thumbnail, even if they only paste a topic, an outline or a script.
-license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
+license: MIT. The full text is in LICENSE.txt
 compatibility: Node.js 18+ for the bundled scripts; the PNG drafts also need the npm package @resvg/resvg-js 2.6.2 (MPL-2.0, free, about 4 MB, no browser). Titles, concepts and the test plan work in any agent that can write files.
 metadata:
-  version: "1.0.0"
-  updated: "2026-11-14"
+  version: "1.0.1"
+  updated: "2026-12-25"
 ---
 
 # YouTube title and thumbnail lab

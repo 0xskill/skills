@@ -1,10 +1,10 @@
 ---
 name: tiktok-app-marketing-kit
 description: Builds an organic TikTok marketing kit for a mobile or web app from its name and selling points. Includes content angles, a hook library, a batch of UGC-style video scripts, Photo Mode carousel posts written slide by slide, a dated two-week posting plan (Markdown and CSV), and Spark Ads-ready variants of the best posts with the authorization steps, disclosure and music rules TikTok publishes. Use this whenever an app founder, indie developer or small growth team wants to market an app, get installs or sign-ups from TikTok, plan TikTok content for a product launch, write UGC scripts or briefs for creators, or prepare organic posts to boost as Spark Ads, even if they just say "how do I get users for my app on TikTok".
-license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
+license: MIT. The full text is in LICENSE.txt
 metadata:
-  version: "1.0.0"
-  updated: "2026-11-11"
+  version: "1.0.1"
+  updated: "2026-12-25"
 ---
 
 # TikTok App Marketing Kit

@@ -1,11 +1,11 @@
 ---
 name: youtube-transcript-to-shorts
 description: Finds the 3-8 strongest YouTube Shorts inside a creator's own long video from its transcript or caption file (.srt, .vtt, .sbv or timestamped text) and turns each into a ready-to-edit clip plan - exact start and end times, why it stands alone, a rewritten first-two-seconds hook, jump-cut edit points, on-screen text, captions, a title and description - plus an optional script of FFmpeg commands that cuts vertical 1080x1920 clips with re-timed per-clip captions. Use it whenever someone wants Shorts, clips, reels, highlights or vertical cuts from a long YouTube video, podcast or livestream they made, or pastes a transcript and asks what to clip, even if they never say "Shorts".
-license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
+license: MIT. The full text is in LICENSE.txt
 compatibility: Node.js 18+ for the bundled scripts. FFmpeg (free, LGPL/GPL) only if the user wants the clips cut locally.
 metadata:
-  version: "1.0.0"
-  updated: "2026-11-14"
+  version: "1.0.1"
+  updated: "2026-12-25"
 ---
 
 # YouTube Transcript to Shorts

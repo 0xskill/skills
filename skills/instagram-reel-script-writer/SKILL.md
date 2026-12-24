@@ -1,10 +1,10 @@
 ---
 name: instagram-reel-script-writer
 description: Write shoot-ready Instagram Reel scripts of 7-90 seconds - a first-second hook that combines the opening visual, on-screen text and spoken line, a timed beat sheet with shots, on-screen text, voiceover and edit notes, a shot list, music direction by genre and tempo instead of named trending audio, a cover line, and a caption with one CTA and at most 5 hashtags - then check that the voiceover fits each beat with a bundled timing script. Use this whenever someone wants to plan, script, storyboard or outline an Instagram Reel or IG short video, turn an idea, blog post or product into a Reel, fix a Reel that loses viewers in the first seconds, or write a talking-head, tutorial, before-and-after, POV or list Reel, even if they just say "make me a reel about X".
-license: Proprietary. Licensed under the 0xskill terms at https://0xskill.com/terms
+license: MIT. The full text is in LICENSE.txt
 metadata:
-  version: "1.0.0"
-  updated: "2026-11-11"
+  version: "1.0.1"
+  updated: "2026-12-25"
 ---
 
 # Instagram Reel script writer
