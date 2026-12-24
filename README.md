@@ -8,6 +8,8 @@ npx skills add 0xskill/skills
 
 Pick one skill with `--skill`, for example `npx skills add 0xskill/skills --skill youtube-seo-kit`.
 
+`npx skills` needs Node.js 22.20 or later. It installs into the current project; add `-g` to install for every project.
+
 | Skill | What it does | Examples |
 | --- | --- | --- |
 | `youtube-seo-kit` | Titles, a description with chapters, and tags for one video, written from its transcript | [See it work](https://0xskill.com/skills/youtube-seo-kit) |
