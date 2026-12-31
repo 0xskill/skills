@@ -18,6 +18,11 @@ const BOSSA = "Dmaj7 | Em7 A7 | Dmaj7 B7 | Em7 A7 | F#m7 B7 | Em7 A7 | Dmaj7";
 const NIGHT = "Dm7 | G7 | Dm7 | G7 | Bbmaj7 | A7 | Dm7 | Dm7";
 const LULLABY = "G | Cadd9 | G | D7 | Em | Cmaj7 | Am7 | D7 | G | G";
 const FUNK = "Em7 | A7 | Em7 | A7 | Cmaj7 | B7 | Em7 | A7 | Em7";
+const ANTHEM = "A | G | D | A | A | G | D | E | F#m | D | A | E | A";
+const RIDDLE = "Em | Em | Am | Em | C | B7 | Em | Em";
+const TWOSTEP = "G | C | G | D7 | G | C | D7 | G | G";
+const DAWN = "Fmaj7 | G | Em7 | Am7 | Fmaj7 | Cmaj7";
+const TANGO = "Dm | Dm | Gm | Dm | A7 | A7 | Dm | Gm | A7 | Dm";
 
 export const TUNES = {
   waltz: {
@@ -93,6 +98,70 @@ export const TUNES = {
       { role: "drums", voice: "kick", hits: "x . . x . . . . x . x . . . . .", gain: 0.15, pan: 0 },
       { role: "drums", voice: "clap", hits: ". . . . x . . . . . . . x . . .", gain: 0.07 },
       { role: "drums", voice: "hat", hits: "x x x x x x x x x x x x x x x x", gain: 0.018 },
+    ],
+  },
+  anthem: {
+    bpm: 126, hall: 1.7, mood: "big and forward, with a kick on every beat: launches, milestones, numbers going up",
+    chords: ANTHEM,
+    close: { voice: "epiano", notes: "A3 E4 A4 C#5" },
+    parts: [
+      { role: "lead", voice: "flute", gain: 0.15, notes: "E5 - - - A5 - - - | B5 - - A5 G5 - - - | F#5 - - - A5 - - - | A5 - - - - - . . | E5 - - - A5 - - - | B5 - - A5 G5 - D6 - | D6 - - C#6 A5 - - - | B5 - - - G#5 - B5 - | C#6 - - - A5 - C#6 - | D6 - - - F#6 - - - | E6 - - C#6 A5 - - - | B5 - - - E6 - D6 - | C#6 - - - - - - -" },
+      { role: "harmony", voice: "strings", chords: ANTHEM, octave: 1, gain: 0.04 },
+      ...stabs("epiano", ANTHEM, "x . . x . . x .", 0.05),
+      { role: "bass", voice: "bass", chords: ANTHEM, pattern: "0 0 0 0 0 0 0 0", octave: -1, gain: 0.17, pan: 0 },
+      { role: "drums", voice: "kick", hits: "x . x . x . x .", gain: 0.15, pan: 0 },
+      { role: "drums", voice: "clap", hits: ". . x . . . x .", gain: 0.06 },
+      { role: "drums", voice: "hat", hits: ". x . x . x . x", gain: 0.03 },
+    ],
+  },
+  riddle: {
+    bpm: 100, beatsPerBar: 5, hall: 2.2, mood: "curious and a little uneasy, in five: questions, myths, bug hunts, a reveal to come",
+    chords: RIDDLE,
+    close: { voice: "epiano", notes: "E4 G4 B4 D5" },
+    parts: [
+      { role: "lead", voice: "flute", gain: 0.13, notes: ". . . . . . B4 - E5 - | G5 - - - F#5 - E5 - - - | . . . . . . C5 - E5 - | A5 - - - G5 - B5 - - - | . . . . . . E5 - G5 - | C6 - - - B5 - A5 - F#5 - | G5 - - - - - E5 - - - | E5 - - - - - - - . ." },
+      { role: "harmony", voice: "strings", chords: RIDDLE, octave: 1, gain: 0.04 },
+      { role: "bass", voice: "bass", gain: 0.23, pan: 0, notes: "E2 . . B2 . . E3 . D3 . | E2 . . B2 . . E3 . D3 . | A2 . . E3 . . A3 . G3 . | E2 . . B2 . . E3 . D3 . | C3 . . G3 . . C3 . B2 . | B2 . . F#3 . . B2 . D#3 . | E2 . . B2 . . E3 . D3 . | E2 - - - - - . . . ." },
+      { role: "drums", voice: "woodblock", hits: "x x x x x", gain: 0.03 },
+      { role: "drums", voice: "kick", hits: "x . . . . . x . . .", gain: 0.13, pan: 0 },
+      { role: "drums", voice: "hat", hits: ". x . x . x . x . x", gain: 0.02 },
+    ],
+  },
+  twostep: {
+    bpm: 108, hall: 1.4, mood: "sunny and plain, stepping in two: how-tos, small businesses, days out, good news",
+    chords: TWOSTEP,
+    close: { voice: "epiano", notes: "G4 B4 D5 G5" },
+    parts: [
+      { role: "lead", voice: "pluck", gain: 0.19, notes: "D5 - G5 - B5 - A5 G5 | E5 - G5 - C6 - - - | B5 - D6 - B5 - G5 - | A5 - F#5 - D5 - - - | D5 - G5 - B5 - A5 G5 | E5 - G5 - E6 - D6 C6 | B5 - A5 - F#5 - A5 - | G5 - - - B5 - D6 - | G5 - - - - - . ." },
+      { role: "bass", voice: "bass", chords: TWOSTEP, pattern: "0 . 2 .", octave: -1, gain: 0.22, pan: 0 },
+      ...stabs("epiano", TWOSTEP, ". x . x", 0.055),
+      { role: "harmony", voice: "flute", gain: 0.07, fromBar: 4, notes: "B5 - - - | C6 - - - | A5 - - - | B5 - - - | B5 - - ." },
+      { role: "drums", voice: "brush", hits: ". x . x", gain: 0.05 },
+      { role: "drums", voice: "shaker", hits: "x x x x x x x x", gain: 0.025 },
+    ],
+  },
+  dawn: {
+    bpm: 60, hall: 2.8, mood: "still and open, long notes without drums: opening shots, landscapes, quiet tools, the end of a story",
+    chords: DAWN,
+    close: { voice: "celesta", notes: "F4 A4 C5 E5" },
+    parts: [
+      { role: "harmony", voice: "strings", chords: DAWN, octave: 1, gain: 0.06 },
+      { role: "bass", voice: "bass", gain: 0.18, pan: 0, notes: "F2 - - - | G2 - - - | E2 - - - | A2 - - - | F2 - - - | C2 - - -" },
+      { role: "harmony", voice: "celesta", gain: 0.12, notes: "A5 . . . E6 . . . | B5 . . . D6 . . G6 | G5 . . . B5 . . . | C6 . . . E6 . . A5 | A5 . . . C6 . . E6 | G5 . . . . . . ." },
+      { role: "lead", voice: "flute", gain: 0.12, fromBar: 2, notes: "D6 - - - B5 - - - | C6 - - - - - E6 - | F6 - - - E6 - C6 - | B5 - - - - - - -" },
+    ],
+  },
+  tango: {
+    bpm: 116, hall: 1.5, mood: "dramatic with a wink: rivalries, a before and after, cats with a plan",
+    chords: TANGO,
+    close: { voice: "epiano", notes: "D4 F4 A4 C5" },
+    parts: [
+      { role: "lead", voice: "flute", gain: 0.15, notes: "A5 - - - - F5 A5 D6 | D6 - C#6 D6 E6 - F6 - | D6 - - - - Bb5 D6 G6 | F6 - E6 D6 A5 - - - | G5 - - - - E5 G5 A5 | Bb5 - A5 G5 E5 - C#5 - | D5 - F5 - A5 - D6 - | Bb5 - - - G5 - Bb5 - | A5 - G5 - E5 - C#5 - | D5 - - - - - . ." },
+      { role: "bass", voice: "bass", chords: TANGO, pattern: "0 . . 2 0 . 2 .", octave: -1, gain: 0.23, pan: 0 },
+      ...stabs("epiano", TANGO, "x . x . x . x .", 0.05),
+      { role: "harmony", voice: "strings", chords: lastBars(TANGO, 6), octave: 1, gain: 0.035, fromBar: 4 },
+      { role: "drums", voice: "brush", hits: ". . x . . . x .", gain: 0.05 },
+      { role: "drums", voice: "woodblock", hits: ". . . . . . . x", gain: 0.035 },
     ],
   },
 };
