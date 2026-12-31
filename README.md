@@ -1,6 +1,6 @@
 # 0xskill: free agent skills
 
-Fifteen free agent skills for Claude Code, Codex, Cursor and Antigravity, made and tested by [0xskill](https://0xskill.com).
+Nineteen free agent skills for Claude Code, Codex, Cursor and Antigravity, made and tested by [0xskill](https://0xskill.com).
 
 ```sh
 npx skills add 0xskill/skills
@@ -10,7 +10,7 @@ Pick one skill with `--skill`, for example `npx skills add 0xskill/skills --skil
 
 `npx skills` needs Node.js 22.20 or later. It installs into the current project; add `-g` to install for every project.
 
-In Claude Code you can also install all fifteen as one plugin:
+In Claude Code you can also install all nineteen as one plugin:
 
 ```
 /plugin marketplace add 0xskill/skills
@@ -31,6 +31,10 @@ In Claude Code you can also install all fifteen as one plugin:
 | `tiktok-script-writer` | A timed TikTok script to film from: an opening with alternates, a beat sheet with shots and voiceover, and the caption | [See it work](https://0xskill.com/skills/tiktok-script-writer) |
 | `tiktok-app-marketing-kit` | Angles, hooks, UGC-style scripts, carousels and a dated two-week plan for marketing an app on TikTok, with posts to boost | [See it work](https://0xskill.com/skills/tiktok-app-marketing-kit) |
 | `tiktok-trend-remix-planner` | Turns a TikTok trend you describe into 3 to 5 versions for your niche, each storyboarded and checked for safety | [See it work](https://0xskill.com/skills/tiktok-trend-remix-planner) |
+| `x-post-writer` | One post for X in three takes, or a thread, with a weighted character count for every post checked by a script | [See it work](https://0xskill.com/skills/x-post-writer) |
+| `x-post-image-maker` | Turns a line or a thread into PNG cards for X in two sizes, with alt text and an overview sheet, in four looks or your brand colours. Needs the npm packages `@resvg/resvg-js` and `fontkit` | [See it work](https://0xskill.com/skills/x-post-image-maker) |
+| `x-profile-kit` | Three display names and bios, a pinned post and a 1500×500 header for an X profile, in a pattern and palette you pick or your brand colours. Needs the npm packages `@resvg/resvg-js` and `fontkit` | [See it work](https://0xskill.com/skills/x-profile-kit) |
+| `x-content-calendar` | Two weeks of finished X posts with counts, as Markdown, a CSV and an ICS file for your calendar app | [See it work](https://0xskill.com/skills/x-content-calendar) |
 | `claude-video-prompts` | 23 tested code to video prompts for short clips, from moving titles to narrated Shorts, with a local render to MP4 | [See it work](https://0xskill.com/skills/claude-video-prompts) |
 | `watch-video` | Lets Claude look at a video file on your computer: a timed transcript, key frames and answers with timestamps | [See it work](https://0xskill.com/skills/watch-video) |
 | `lyric-video-maker` | Your own song and its lyrics as a lyric video: a 3D scene for every line, with the words as things in it, recorded in Chrome on your own computer. Needs FFmpeg and a one-time 1.3 GB download to listen to English singing | [See it work](https://0xskill.com/skills/lyric-video-maker) |
@@ -41,7 +45,7 @@ More skills, with the examples they made, are at [0xskill.com](https://0xskill.c
 
 ## Licence
 
-The twelve YouTube, Instagram and TikTok skills are released under the [MIT License](LICENSE): use, copy, change and share them, commercially too, as long as the copyright and licence notice stays with them. Our name, our logo and the examples on [0xskill.com](https://0xskill.com) are not covered by it.
+The sixteen YouTube, Instagram, TikTok and X skills are released under the [MIT License](LICENSE): use, copy, change and share them, commercially too, as long as the copyright and licence notice stays with them. Our name, our logo and the examples on [0xskill.com](https://0xskill.com) are not covered by it.
 
 Three skills are not under MIT: `claude-video-prompts`, `watch-video` and `lyric-video-maker`. You may use them in your own work, personal or commercial, but not resell, republish or redistribute their files; see [LICENSE-VIDEO-SKILLS](LICENSE-VIDEO-SKILLS).
 
