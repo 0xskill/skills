@@ -1,6 +1,6 @@
 # 0xskill: free agent skills
 
-Sixteen free agent skills for Claude Code, Codex, Cursor and Antigravity, made and tested by [0xskill](https://0xskill.com).
+Fifteen free agent skills for Claude Code, Codex, Cursor and Antigravity, made and tested by [0xskill](https://0xskill.com).
 
 ```sh
 npx skills add 0xskill/skills
@@ -26,7 +26,6 @@ Pick one skill with `--skill`, for example `npx skills add 0xskill/skills --skil
 | `tiktok-trend-remix-planner` | Turns a TikTok trend you describe into 3 to 5 versions for your niche, each storyboarded and checked for safety | [See it work](https://0xskill.com/skills/tiktok-trend-remix-planner) |
 | `claude-video-prompts` | 23 tested code to video prompts for short clips, from moving titles to narrated Shorts, with a local render to MP4 | [See it work](https://0xskill.com/skills/claude-video-prompts) |
 | `watch-video` | Lets Claude look at a video file on your computer: a timed transcript, key frames and answers with timestamps | [See it work](https://0xskill.com/skills/watch-video) |
-| `claude-3d-animation` | A short 3D cartoon from one idea: characters with a story, built, animated and rendered by code in Blender on your own computer, with music and sound effects. Needs Blender 5.0 or newer; not an official Blender product | [See it work](https://0xskill.com/skills/claude-3d-animation) |
 | `lyric-video-maker` | Your own song and its lyrics as a lyric video: a 3D scene for every line, with the words as things in it, recorded in Chrome on your own computer. Needs FFmpeg and a one-time 1.3 GB download to listen to English singing | [See it work](https://0xskill.com/skills/lyric-video-maker) |
 
 Each skill is plain Markdown with small Node.js or Python scripts, so you can read everything before you install it.
@@ -37,6 +36,6 @@ More skills, with the examples they made, are at [0xskill.com](https://0xskill.c
 
 The twelve YouTube, Instagram and TikTok skills are released under the [MIT License](LICENSE): use, copy, change and share them, commercially too, as long as the copyright and licence notice stays with them. Our name, our logo and the examples on [0xskill.com](https://0xskill.com) are not covered by it.
 
-Four skills are not under MIT: `claude-video-prompts`, `watch-video`, `claude-3d-animation` and `lyric-video-maker`. You may use them in your own work, personal or commercial, but not resell, republish or redistribute their files; see [LICENSE-VIDEO-SKILLS](LICENSE-VIDEO-SKILLS).
+Three skills are not under MIT: `claude-video-prompts`, `watch-video` and `lyric-video-maker`. You may use them in your own work, personal or commercial, but not resell, republish or redistribute their files; see [LICENSE-VIDEO-SKILLS](LICENSE-VIDEO-SKILLS).
 
 0xskill is independent of the companies whose products its skills name.
