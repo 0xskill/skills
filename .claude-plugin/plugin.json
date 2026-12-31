@@ -1,0 +1,12 @@
+{
+  "name": "free-skills",
+  "description": "The free agent skills from 0xskill: scripts, titles, captions, hooks and plans for YouTube, Instagram and TikTok, code to video prompts, lyric videos and a skill that lets the agent watch a video file.",
+  "author": {
+    "name": "0xskill",
+    "email": "support@0xskill.com",
+    "url": "https://0xskill.com"
+  },
+  "homepage": "https://0xskill.com/skills/free",
+  "repository": "https://github.com/0xskill/skills",
+  "keywords": ["agent-skills", "youtube", "instagram", "tiktok", "video", "code-to-video", "content", "social"]
+}

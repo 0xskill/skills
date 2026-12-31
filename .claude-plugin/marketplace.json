@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "0xskill",
+  "description": "Free agent skills made and tested by 0xskill",
+  "owner": {
+    "name": "0xskill",
+    "email": "support@0xskill.com",
+    "url": "https://0xskill.com"
+  },
+  "plugins": [
+    {
+      "name": "free-skills",
+      "description": "The free agent skills from 0xskill for YouTube, Instagram, TikTok and code-made video, each with real outputs shown at 0xskill.com.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://0xskill.com/skills/free"
+    }
+  ]
+}

@@ -10,6 +10,13 @@ Pick one skill with `--skill`, for example `npx skills add 0xskill/skills --skil
 
 `npx skills` needs Node.js 22.20 or later. It installs into the current project; add `-g` to install for every project.
 
+In Claude Code you can also install all fifteen as one plugin:
+
+```
+/plugin marketplace add 0xskill/skills
+/plugin install free-skills@0xskill
+```
+
 | Skill | What it does | Examples |
 | --- | --- | --- |
 | `youtube-seo-kit` | Titles, a description with chapters, and tags for one video, built on phrases checked against YouTube's search suggestions. The check needs network access | [See it work](https://0xskill.com/skills/youtube-seo-kit) |
