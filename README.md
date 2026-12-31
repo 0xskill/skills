@@ -1,6 +1,6 @@
 # 0xskill: free agent skills
 
-Nineteen free agent skills for Claude Code, Codex, Cursor and Antigravity, made and tested by [0xskill](https://0xskill.com).
+Twenty-two free agent skills for Claude Code, Codex, Cursor and Antigravity, made and tested by [0xskill](https://0xskill.com).
 
 ```sh
 npx skills add 0xskill/skills
@@ -10,7 +10,7 @@ Pick one skill with `--skill`, for example `npx skills add 0xskill/skills --skil
 
 `npx skills` needs Node.js 22.20 or later. It installs into the current project; add `-g` to install for every project.
 
-In Claude Code you can also install all nineteen as one plugin:
+In Claude Code you can also install all twenty-two as one plugin:
 
 ```
 /plugin marketplace add 0xskill/skills
@@ -31,6 +31,9 @@ In Claude Code you can also install all nineteen as one plugin:
 | `tiktok-script-writer` | A timed TikTok script to film from: an opening with alternates, a beat sheet with shots and voiceover, and the caption | [See it work](https://0xskill.com/skills/tiktok-script-writer) |
 | `tiktok-app-marketing-kit` | Angles, hooks, UGC-style scripts, carousels and a dated two-week plan for marketing an app on TikTok, with posts to boost | [See it work](https://0xskill.com/skills/tiktok-app-marketing-kit) |
 | `tiktok-trend-remix-planner` | Turns a TikTok trend you describe into 3 to 5 versions for your niche, each storyboarded and checked for safety | [See it work](https://0xskill.com/skills/tiktok-trend-remix-planner) |
+| `tiktok-caption-hashtag-kit` | Three captions for one TikTok video, each with a search phrase in its opening line, hashtags and a character count checked by a script | [See it work](https://0xskill.com/skills/tiktok-caption-hashtag-kit) |
+| `tiktok-profile-kit` | Eight or more username ideas, three nicknames with matching bios and a website line for a TikTok profile, with every length checked by a script | [See it work](https://0xskill.com/skills/tiktok-profile-kit) |
+| `tiktok-slideshow-maker` | Turns notes into a TikTok photo post: 1080×1920 slides as PNG and JPEG, an overview, a margin preview and a counted title and description. Needs the npm packages `@resvg/resvg-js`, `fontkit` and `jpeg-js` | [See it work](https://0xskill.com/skills/tiktok-slideshow-maker) |
 | `x-post-writer` | One post for X in three takes, or a thread, with a weighted character count for every post checked by a script | [See it work](https://0xskill.com/skills/x-post-writer) |
 | `x-post-image-maker` | Turns a line or a thread into PNG cards for X in two sizes, with alt text and an overview sheet, in four looks or your brand colours. Needs the npm packages `@resvg/resvg-js` and `fontkit` | [See it work](https://0xskill.com/skills/x-post-image-maker) |
 | `x-profile-kit` | Three display names and bios, a pinned post and a 1500×500 header for an X profile, in a pattern and palette you pick or your brand colours. Needs the npm packages `@resvg/resvg-js` and `fontkit` | [See it work](https://0xskill.com/skills/x-profile-kit) |
@@ -45,7 +48,7 @@ More skills, with the examples they made, are at [0xskill.com](https://0xskill.c
 
 ## Licence
 
-The sixteen YouTube, Instagram, TikTok and X skills are released under the [MIT License](LICENSE): use, copy, change and share them, commercially too, as long as the copyright and licence notice stays with them. Our name, our logo and the examples on [0xskill.com](https://0xskill.com) are not covered by it.
+The nineteen YouTube, Instagram, TikTok and X skills are released under the [MIT License](LICENSE): use, copy, change and share them, commercially too, as long as the copyright and licence notice stays with them. Our name, our logo and the examples on [0xskill.com](https://0xskill.com) are not covered by it.
 
 Three skills are not under MIT: `claude-video-prompts`, `watch-video` and `lyric-video-maker`. You may use them in your own work, personal or commercial, but not resell, republish or redistribute their files; see [LICENSE-VIDEO-SKILLS](LICENSE-VIDEO-SKILLS).
 
