@@ -4,7 +4,7 @@ import { existsSync, mkdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { SR, bus, dbToGain, decode, loudness, run, writeWav } from "./audio.mjs";
 import { makeAmbience, makeEffect } from "./effects.mjs";
-import { bedRoot, renderMusic, silence } from "./music.mjs";
+import { chordUnder, lufsOf, renderMusic, silence } from "./music.mjs";
 import { resolvePlan } from "./timeline.mjs";
 import { writeCues } from "./voice.mjs";
 
@@ -23,12 +23,6 @@ export const talkEnvelope = (voice) => {
   const smooth = new Float32Array(frames);
   for (let f = 1; f < frames; f += 1) smooth[f] = smooth[f - 1] + (held[f] > smooth[f - 1] ? 0.25 : 0.033) * (held[f] - smooth[f - 1]);
   return Float32Array.from({ length: voice.length }, (_, i) => smooth[Math.floor(i / hop)]);
-};
-
-const measure = (work, name, channels) => {
-  const path = join(work, `${name}.wav`);
-  writeWav(path, channels);
-  return loudness(path).lufs;
 };
 
 /** Two-pass EBU R128 normalisation to `lufs`, true peak at most `truePeak`, 16-bit 48 kHz stereo WAV. */
@@ -59,13 +53,15 @@ export const makeMix = (config, { log = console.log } = {}) => {
 
   const n = Math.round(length * SR);
   const voice = hasVoice ? decode(join(config.work, "voice.wav"))[0].slice(0, n) : new Float32Array(n);
-  const voiceLufs = hasVoice ? measure(config.work, "stem-voice", [voice]) : -20;
+  const voiceLufs = hasVoice ? lufsOf([voice]) : -20;
   const talk = hasVoice ? talkEnvelope(voice) : new Float32Array(n);
   const out = bus(length);
 
   if (plan.music) {
-    const [ml, mr] = renderMusic(plan.music, { length, quiet: plan.quiet, projectDir: config.projectDir });
-    const musicLufs = measure(config.work, "stem-music", [ml, mr]);
+    const render = (options) => renderMusic(plan.music, { length, quiet: plan.quiet, projectDir: config.projectDir, ...options });
+    const [ml, mr] = render();
+    // Weighed as written: a "soft" stretch then stays under the rest, also when the whole film is soft.
+    const musicLufs = lufsOf(render({ soft: 1 }));
     const gain = Number.isFinite(musicLufs) ? dbToGain(voiceLufs - config.mix.musicBelowVoice - musicLufs + (plan.music.gain ?? 0)) : 0;
     for (let i = 0; i < n; i += 1) {
       const duck = gain * dbToGain(-config.mix.duck * talk[i]);
@@ -92,10 +88,9 @@ export const makeMix = (config, { log = console.log } = {}) => {
       out.r[i] += qr[i];
     }
   }
-  const root = plan.music?.bed ? bedRoot(plan.music.bed) : 57;
   for (const e of plan.effects) {
     const seconds = e.until !== undefined ? e.until - e.at : undefined;
-    const { sound, gain } = makeEffect(e.sound, e.seed, { seconds, root });
+    const { sound, gain } = makeEffect(e.sound, e.seed, { seconds, chord: chordUnder(plan.music, e.at, length) });
     out.add(e.at, sound, gain * dbToGain(e.gain ?? 0), e.pan ?? 0);
   }
   for (let i = 0; i < n; i += 1) {

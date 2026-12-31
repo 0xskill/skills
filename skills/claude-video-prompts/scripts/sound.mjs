@@ -3,9 +3,10 @@
 // Plain Node (>= 20) and FFmpeg; the voice and the listening run through `npx hyperframes@0.9.33`.
 // Format and advice: references/sound.md.
 import { resolve } from "node:path";
+import { BEDS } from "./lib/sound/beds.mjs";
 import { loadConfig } from "./lib/sound/config.mjs";
 import { makeMix } from "./lib/sound/mix.mjs";
-import { AMBIENCES, BEDS, EFFECTS } from "./lib/sound/names.mjs";
+import { AMBIENCES, EFFECTS } from "./lib/sound/names.mjs";
 import { verifyFile } from "./lib/sound/verify.mjs";
 import { makeVoice } from "./lib/sound/voice.mjs";
 

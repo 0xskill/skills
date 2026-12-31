@@ -2,7 +2,8 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { lineUnits, normalizeWord, scriptTokens } from "./align.mjs";
-import { AMBIENCES, BEDS, EFFECTS, LEVELS } from "./names.mjs";
+import { LEVELS, bedProblem } from "./beds.mjs";
+import { AMBIENCES, EFFECTS } from "./names.mjs";
 
 export const DEFAULTS = {
   files: { cues: "cues.json", cuesScript: "cues.js", soundtrack: "soundtrack.wav" },
@@ -59,7 +60,8 @@ export const checkConfig = (raw) => {
   const music = raw.music ?? null;
   if (music) {
     checkKeys("music", music, ["bed", "file", "bpm", "start", "gain", "sections"]);
-    if (!music.file && !(music.bed in BEDS)) fail("music", `"bed" must be one of ${Object.keys(BEDS).join(", ")}, or give "file"`);
+    const problem = music.file ? undefined : bedProblem(music);
+    if (problem) fail("music", `${problem}; or give "file"`);
     checkTime("music.start", music.start, true);
     (music.sections ?? []).forEach((s, i) => {
       checkKeys(`music.sections[${i}]`, s, ["at", "level", "snap"]);

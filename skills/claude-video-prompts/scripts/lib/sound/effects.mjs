@@ -77,14 +77,13 @@ const MAKERS = {
     });
     return { sound: normalize(mul(sum(warble, sweep(0.6, s, 5000, 600, 0.4)), signal(0.6, (t) => Math.sin(Math.PI * (t / 0.6))))), gain: 0.4 };
   },
-  land: (s, { root = 57 } = {}) => {
-    const notes = [0, 3, 7, 12].map((n) => root + 12 + n);
-    const stab = notes.reduce((acc, m, k) => sum(acc, pluck(hz(m), 1.8, s + k, 0.8)), new Float32Array(1));
+  land: (s, { chord = [69, 72, 76, 81].map(hz) } = {}) => {
+    const stab = chord.reduce((acc, f, k) => sum(acc, pluck(f, 1.8, s + k, 0.8)), new Float32Array(1));
     return { sound: normalize(sum(stab, scale(crash(s, 1.8), 0.35), scale(kick(0.3), 0.5))), gain: 0.5 };
   },
 };
 
-/** An effect by name. opts: { seconds } for a riser, { root } (MIDI) for "land" in the music's key. */
+/** An effect by name. opts: { seconds } for a riser, { chord } (Hz) for "land". */
 export const makeEffect = (name, seed = 1, opts = {}) => {
   const maker = MAKERS[name];
   if (!maker) throw new Error(`unknown effect "${name}" (effects: ${Object.keys(EFFECTS).join(", ")})`);

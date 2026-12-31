@@ -79,15 +79,6 @@ export const brush = (seed) => sum(mul(band(noise(0.3, seed), 1500, 7000), decay
 
 export const crash = (seed, seconds = 1.8) => mul(highpass(band(noise(seconds, seed), 3000, 15000), 3500), decay(seconds, 0.002, seconds / 4));
 
-/** Vinyl dust: sparse clicks over a quiet hiss. */
-export const dust = (seconds, seed) => {
-  const next = rng(seed);
-  const hiss = scale(band(noise(seconds, seed + 1), 1500, 6000), 0.05);
-  const clicks = new Float32Array(samples(seconds));
-  for (let i = 0; i < clicks.length; i += 1) if (next() > 0.9994) clicks[i] = next() * 0.8;
-  return sum(hiss, lowpass(clicks, 5000));
-};
-
 /** Bell: inharmonic partials with long decays (a ding, or a top note). */
 export const bell = (f, seconds = 1.4) =>
   normalize(

@@ -30,7 +30,7 @@ with no voice; FIX1 is said, then its demo plays in silence under a "LISTEN" sti
 the same for FIX2 and NAME2, with a different pair of scenes; TRY lands on the last demo.
 Sound: each scene has its own sound you would recognise with your eyes shut ([SOUND A], [SOUND B],
 [SOUND C]) as ambience that starts and stops where the trick says, not where the picture cuts;
-marimba bed at soft, quiet during each demo; a rewind on each reset, a snap when something is
+bossa bed at soft, quiet during each demo; a rewind on each reset, a snap when something is
 dragged into place.
 Look: [BG HEX], [INK HEX], one accent [ACCENT HEX]; font [Fredoka 500/700]; captions from the
 skill's caption component between the viewer and the diagram; [LOGO] 80 px in the top-left corner.
@@ -58,7 +58,7 @@ Picture: one flat illustrated scene per line ([SCENE 1] to [SCENE 5]) with a slo
 date or number in WHEN lands as a big label when it is said; a new scene on each line's first word.
 Beats follow the voice: frame 0 shows scene 1 and HOOK; a 0.6 s gap before END with the music
 stopped, then END lands and holds 2 s.
-Sound: lofi bed at soft, full from TURN's second phrase, quiet in the gap before END; a whoosh
+Sound: night bed at soft, full from TURN's second phrase, quiet in the gap before END; a whoosh
 0.25 s before each scene change (so it never covers the line's first word), a hit on the date;
 [AMBIENCE, e.g. room or wind] under the scene where it fits. A name the voice may say wrong goes
 on screen as a label, not into the copy; end TURN on a phrase, not a one-syllable word.
@@ -87,7 +87,7 @@ bright enough to pass the contrast check); on the first word of each item its nu
 slams in and its icon or small illustration builds next to its name; number one gets the accent
 colour and a bigger slot.
 Beats follow the voice: frame 0 shows HOOK and the empty slots; END holds 2 s on all three.
-Sound: pulse bed at intro under HOOK, full from THREE (on the beat), a hit on each number, a riser
+Sound: funk bed at intro under HOOK, full from THREE (on the beat), a hit on each number, a riser
 into ONE and a drop on its number, a ding on END.
 Look: [BG HEX], [INK HEX], [ACCENT HEX]; font [Inter 800/500]; captions from the skill's caption
 component above the bottom fifth; [LOGO] 80 px in the top-left corner.

@@ -1,16 +1,4 @@
-// The names sound.json may use: music beds, effects and ambiences, with what each is for.
-// Shared by the validator, the mixer and `sound.mjs --help`.
-
-/** Music beds made in code. bpm sets the beat grid that cues can snap to. */
-export const BEDS = {
-  pulse: { bpm: 120, mood: "bright and driving: synth plucks, sub bass, kick and clap; countdowns, lists, launches" },
-  marimba: { bpm: 100, mood: "warm and light: marimba, soft bass, shaker; explainers, how-tos, friendly stories" },
-  lofi: { bpm: 84, mood: "calm and close: electric piano chords, brushed drums, a little vinyl dust; stories, reflections" },
-  tension: { bpm: 96, mood: "low and curious: pulsing bass, ticking hats, a rising pad; reveals, myths, questions" },
-};
-
-/** Music section levels, from least to most. */
-export const LEVELS = ["off", "intro", "soft", "full"];
+// The effects and ambiences by name, with what each is for.
 
 /** Short effects. Every one is layered, filtered and shaped from seeded noise and oscillators. */
 export const EFFECTS = {
@@ -30,7 +18,7 @@ export const EFFECTS = {
   spray: "a burst of water or particles",
   snap: "a tight clip snap: a clip clicking into place",
   rewind: "a tape rewind: going back in time",
-  land: "a chord stab and cymbal in the music's key: the last card lands",
+  land: "a chord stab and cymbal, on the music's chord: the last card lands",
 };
 
 /** Room and scene sounds that run for a stretch (from/to), for J-cuts and L-cuts. */
