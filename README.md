@@ -1,6 +1,6 @@
 # 0xskill: free agent skills
 
-Twenty-two free agent skills for Claude Code, Codex, Cursor and Antigravity, made and tested by [0xskill](https://0xskill.com).
+Twenty-six free agent skills for Claude Code, Codex, Cursor and Antigravity, made and tested by [0xskill](https://0xskill.com).
 
 ```sh
 npx skills add 0xskill/skills
@@ -10,7 +10,7 @@ Pick one skill with `--skill`, for example `npx skills add 0xskill/skills --skil
 
 `npx skills` needs Node.js 22.20 or later. It installs into the current project; add `-g` to install for every project.
 
-In Claude Code you can also install all twenty-two as one plugin:
+In Claude Code you can also install all twenty-six as one plugin:
 
 ```
 /plugin marketplace add 0xskill/skills
@@ -38,6 +38,10 @@ In Claude Code you can also install all twenty-two as one plugin:
 | `x-post-image-maker` | Turns a line or a thread into PNG cards for X in two sizes, with alt text and an overview sheet, in four looks or your brand colours. Needs the npm packages `@resvg/resvg-js` and `fontkit` | [See it work](https://0xskill.com/skills/x-post-image-maker) |
 | `x-profile-kit` | Three display names and bios, a pinned post and a 1500×500 header for an X profile, in a pattern and palette you pick or your brand colours. Needs the npm packages `@resvg/resvg-js` and `fontkit` | [See it work](https://0xskill.com/skills/x-profile-kit) |
 | `x-content-calendar` | Two weeks of finished X posts with counts, as Markdown, a CSV and an ICS file for your calendar app | [See it work](https://0xskill.com/skills/x-content-calendar) |
+| `linkedin-post-writer` | One idea or article as three LinkedIn posts, each with a character count checked by a script, and a plain copy of any bold lettering you ask for | [See it work](https://0xskill.com/skills/linkedin-post-writer) |
+| `linkedin-profile-kit` | Five headlines, two About sections, an Experience entry and public URL ideas for a LinkedIn profile, or taglines and descriptions for a company Page, with every length checked by a script | [See it work](https://0xskill.com/skills/linkedin-profile-kit) |
+| `linkedin-banner-maker` | Three LinkedIn banners as PNGs, 1584×396 for a profile or 1512×256 for a company Page, with an overview and a preview of where the photo or logo may sit, in patterns and a palette you pick or your brand colours. Needs the npm packages `@resvg/resvg-js` and `fontkit` | [See it work](https://0xskill.com/skills/linkedin-banner-maker) |
+| `linkedin-carousel-maker` | Turns notes or an article into a LinkedIn document post: one PDF with a PNG of each page, an overview and a counted title, post and page transcript. Needs the npm packages `@resvg/resvg-js` and `fontkit` | [See it work](https://0xskill.com/skills/linkedin-carousel-maker) |
 | `claude-video-prompts` | 23 tested code to video prompts for short clips, from moving titles to narrated Shorts, with a local render to MP4 | [See it work](https://0xskill.com/skills/claude-video-prompts) |
 | `watch-video` | Lets Claude look at a video file on your computer: a timed transcript, key frames and answers with timestamps | [See it work](https://0xskill.com/skills/watch-video) |
 | `lyric-video-maker` | Your own song and its lyrics as a lyric video: a 3D scene for every line, with the words as things in it, recorded in Chrome on your own computer. Needs FFmpeg and a one-time 1.3 GB download to listen to English singing | [See it work](https://0xskill.com/skills/lyric-video-maker) |
@@ -48,7 +52,7 @@ More skills, with the examples they made, are at [0xskill.com](https://0xskill.c
 
 ## Licence
 
-The nineteen YouTube, Instagram, TikTok and X skills are released under the [MIT License](LICENSE): use, copy, change and share them, commercially too, as long as the copyright and licence notice stays with them. Our name, our logo and the examples on [0xskill.com](https://0xskill.com) are not covered by it.
+The twenty-three YouTube, Instagram, TikTok, X and LinkedIn skills are released under the [MIT License](LICENSE): use, copy, change and share them, commercially too, as long as the copyright and licence notice stays with them. Our name, our logo and the examples on [0xskill.com](https://0xskill.com) are not covered by it.
 
 Three skills are not under MIT: `claude-video-prompts`, `watch-video` and `lyric-video-maker`. You may use them in your own work, personal or commercial, but not resell, republish or redistribute their files; see [LICENSE-VIDEO-SKILLS](LICENSE-VIDEO-SKILLS).
 
